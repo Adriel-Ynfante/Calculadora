@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora Científica</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+    <div class="calculator">
+        <div class="mode-toggle">
+            <button class="mode-btn active" onclick="toggleMode('deg')">DEG</button>
+            <button class="mode-btn" onclick="toggleMode('rad')">RAD</button>
+        </div>
+        
+        <div class="display">
+            <div class="display-secondary" id="secondaryDisplay"></div>
+            <div class="display-main" id="mainDisplay">0</div>
+        </div>
+        
+        <div class="buttons">
+            <button class="btn clear" onclick="clearAll()">C</button>
+            <button class="btn clear" onclick="clearEntry()">CE</button>
+            <button class="btn operator" onclick="backspace()">⌫</button>
+            <button class="btn operator" onclick="appendToDisplay('/')" title="División">÷</button>
+            <button class="btn function" onclick="calculateFunction('sqrt')" title="Raíz cuadrada">√</button>
+            <button class="btn function" onclick="appendToDisplay('^')" title="Potencia">x^y</button>
+            
+            <button class="btn function" onclick="calculateFunction('sin')" title="Seno">sin</button>
+            <button class="btn function" onclick="calculateFunction('cos')" title="Coseno">cos</button>
+            <button class="btn function" onclick="calculateFunction('tan')" title="Tangente">tan</button>
+            <button class="btn operator" onclick="appendToDisplay('*')" title="Multiplicación">×</button>
+            <button class="btn function" onclick="calculateFunction('log')" title="Logaritmo base 10">log</button>
+            <button class="btn function" onclick="calculateFunction('ln')" title="Logaritmo natural">ln</button>
+            
+            <button class="btn" onclick="appendToDisplay('7')">7</button>
+            <button class="btn" onclick="appendToDisplay('8')">8</button>
+            <button class="btn" onclick="appendToDisplay('9')">9</button>
+            <button class="btn operator" onclick="appendToDisplay('-')" title="Resta">-</button>
+            <button class="btn function" onclick="appendToDisplay('(')" title="Paréntesis izquierdo">(</button>
+            <button class="btn function" onclick="appendToDisplay(')')" title="Paréntesis derecho">)</button>
+            
+            <button class="btn" onclick="appendToDisplay('4')">4</button>
+            <button class="btn" onclick="appendToDisplay('5')">5</button>
+            <button class="btn" onclick="appendToDisplay('6')">6</button>
+            <button class="btn operator" onclick="appendToDisplay('+')" title="Suma">+</button>
+            <button class="btn function" onclick="appendConstant('pi')" title="Pi">π</button>
+            <button class="btn function" onclick="appendConstant('e')" title="Número e">e</button>
+            
+            <button class="btn" onclick="appendToDisplay('1')">1</button>
+            <button class="btn" onclick="appendToDisplay('2')">2</button>
+            <button class="btn" onclick="appendToDisplay('3')">3</button>
+            <button class="btn function" onclick="calculateFunction('factorial')" title="Factorial">n!</button>
+            <button class="btn function" onclick="toggleSign()" title="Cambiar signo">±</button>
+            <button class="btn function" onclick="calculateFunction('reciprocal')" title="Recíproco">1/x</button>
+            
+            <button class="btn zero" onclick="appendToDisplay('0')">0</button>
+            <button class="btn" onclick="appendToDisplay('.')">.</button>
+            <button class="btn equals" onclick="calculate()">=</button>
+        </div>
+    </div>
+
+<script src="/script.js"></script>
+</body>
+</html>
